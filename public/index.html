@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MedicTN | SEVILI</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#top"><span class="brand-mark">♥</span><span>MedicTN</span></a>
+  <nav><a href="#assistant">SEVILI</a><a href="#specialties">Specialties</a><a href="#finder">Find hospitals</a><a href="#schemes">Schemes</a><a href="#helplines">Helplines</a></nav>
+  <div class="header-actions">
+    <span id="who"></span>
+    <button id="authBtn" class="btn btn-outline" type="button" hidden>Sign out</button>
+    <a class="btn btn-gradient" href="tel:108">Emergency 108</a>
+    <button class="menu-toggle" type="button" aria-label="Open menu">☰</button>
+  </div>
+</header>
+<main id="top">
+  <section id="hero" class="hero reveal">
+    <div class="hero-copy">
+      <span class="eyebrow"><i></i>TAMIL NADU HEALTH GUIDE</span>
+      <h1>Find the right care with <em>SEVILI</em></h1>
+      <p class="lead">Information on hospitals, health schemes and helplines in Tamil Nadu.</p>
+      <div class="hero-ctas"><a class="btn btn-gradient" href="#assistant">Ask SEVILI</a><a class="btn btn-outline" href="#finder">Find hospitals</a></div>
+    </div>
+    <div class="hero-visual"><img class="sevili-hero" src="/sevili.png" alt="SEVILI assistant"></div>
+  </section>
+
+  <section id="assistant" class="section assistant-section reveal">
+    <div class="chat-panel">
+      <div class="chat-top"><span class="chat-avatar">S</span><div><b>SEVILI</b><small>Information, not medical advice</small></div><button id="newChat" class="btn btn-outline" type="button">New chat</button></div>
+      <div id="chat" aria-live="polite"></div>
+      <div class="suggestions">
+        <button class="suggestion" type="button" data-q="Which hospitals in Chennai list cardiology?">Cardiology in Chennai</button>
+        <button class="suggestion" type="button" data-q="Who is eligible for CMCHIS?">CMCHIS eligibility</button>
+        <button class="suggestion" type="button" data-q="What is the 104 helpline?">104 helpline</button>
+      </div>
+      <form id="form"><input id="q" placeholder="Ask about hospitals, schemes or helplines…" autocomplete="off" maxlength="500"><button class="btn btn-gradient send">Send</button></form>
+      <p class="chat-disclaimer">In an emergency, call 108.</p>
+    </div>
+  </section>
+
+  <section id="specialties" class="section">
+    <div class="section-heading"><h2>Medical <em>specialties</em></h2></div>
+    <div id="guide" class="directory-card">
+      <div class="row"><select id="concern" aria-label="Health area"></select></div>
+      <div id="guideOut"></div>
+    </div>
+    <div id="specialtyCards" class="specialty-grid"></div>
+  </section>
+
+  <section id="finder" class="section directory-section reveal">
+    <div class="section-heading"><h2>Find <em>hospitals</em></h2></div>
+    <div class="directory-card">
+      <h3>By specialty and city</h3>
+      <div class="row"><select id="spec" aria-label="Specialty"></select><select id="specCity" aria-label="City"><option value="">All cities</option></select></div>
+      <button id="specBtn" class="btn btn-gradient" type="button">Search</button>
+      <div id="specOut" class="results"></div>
+    </div>
+    <div class="directory-card nearby-card">
+      <h3>Near me</h3>
+      <p>Your browser will ask to share your location.</p>
+      <div class="row"><select id="nearType" aria-label="Hospital type"><option value="">All hospitals</option><option value="government">Government</option><option value="private">Private</option></select></div>
+      <button id="nearBtn" class="btn btn-gradient" type="button">Find nearby</button>
+      <div id="nearOut" class="results"></div>
+    </div>
+  </section>
+
+  <section id="schemes" class="section schemes-section reveal">
+    <div class="section-heading"><h2>Health <em>schemes</em></h2><p>Rules can change. Confirm on the official site.</p></div>
+    <div class="scheme-grid">
+      <article class="scheme-card"><div class="scheme-photo photo-one"></div><div class="scheme-content"><h3>CMCHIS</h3><p>Tamil Nadu cashless health insurance for eligible families.</p><a href="https://www.myscheme.gov.in/schemes/cmchis" target="_blank" rel="noopener">Learn more</a></div></article>
+      <article class="scheme-card"><div class="scheme-photo photo-two"></div><div class="scheme-content"><h3>PM-JAY</h3><p>Central scheme for inpatient hospital cover for eligible people.</p><a href="https://pmjay.gov.in/" target="_blank" rel="noopener">Learn more</a></div></article>
+      <article class="scheme-card"><div class="scheme-photo photo-three"></div><div class="scheme-content"><h3>Makkalai Thedi Maruthuvam</h3><p>Field-level care for non-communicable diseases.</p><a href="https://financedept.tn.gov.in/en/my-documents/2020/07/19_hfw_e_pn_2023_24.pdf" target="_blank" rel="noopener">Learn more</a></div></article>
+    </div>
+  </section>
+
+  <section id="helplines" class="section helpline-section reveal">
+    <div><h2>Helplines</h2><p>Tap a number to call.</p></div>
+    <div class="helpline-grid">
+      <a class="helpline-card emergency" href="tel:108"><b>108</b><span>Emergency ambulance</span></a>
+      <a class="helpline-card" href="tel:104"><b>104</b><span>Health helpline</span></a>
+      <a class="helpline-card" href="tel:102"><b>102</b><span>Pregnancy ambulance</span></a>
+      <a class="helpline-card" href="tel:14416"><b>14416</b><span>Mental health support</span></a>
+    </div>
+  </section>
+</main>
+<footer><p>MedicTN is a course project with sample data. It is not medical advice.</p></footer>
+<script src="/chat.js"></script>
+</body>
+</html>
